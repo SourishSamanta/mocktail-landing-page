@@ -26,7 +26,7 @@ const Cocktails = () => {
         })
     })
   return (
-    <section id='cocktails' className='noisy ' >
+    <section id='cocktails' className='noisy overflow-hidden' >
         <img src="/images/cocktail-left-leaf.png" alt="l-leaf" id='c-left-leaf' />
         <img src="/images/cocktail-right-leaf.png" alt="l-right" id='c-right-leaf' />
 
